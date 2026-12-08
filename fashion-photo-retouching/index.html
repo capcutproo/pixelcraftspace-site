@@ -167,7 +167,7 @@ footer{padding:30px 5vw;color:var(--mut);font-size:11px;letter-spacing:.18em;tex
 .sv{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:7vh}
 .sv article{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#0a0f0d;transition:.3s}
 .sv article:hover{border-color:#2f5444;transform:translateY(-4px)}
-.sv img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top}
+.sv img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center 15%;background:#0a0f0d;display:block}
 .sv div{padding:22px 22px 26px}
 .sv h3{font-weight:400;font-size:20px;margin-bottom:10px}
 .sv p{color:var(--mut);line-height:1.7;font-size:14.5px}
@@ -211,7 +211,7 @@ footer .fl a{margin:0}
 @media(max-width:860px){.cp{height:min(480px,calc(100vh - 100px))}}
 
 .svl{display:block;color:inherit;text-decoration:none;cursor:pointer}
-.svl img{transition:transform .6s}.svl:hover img{transform:scale(1.04)}
+.svl img{transition:transform .6s}.svl:hover img{transform:scale(1.02)}
 .sv article{overflow:hidden}
 .vb{display:block;margin-top:14px;color:var(--acc);font-size:12px;letter-spacing:.15em;text-transform:uppercase}
 .lb{position:fixed;inset:0;z-index:60;background:#000e;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;flex-direction:column;gap:14px;padding:16px}
@@ -252,6 +252,7 @@ footer.ft{text-align:left;text-transform:none;letter-spacing:0;font-size:14px;pa
 .fc{margin-top:7vh;padding-top:22px;border-top:1px solid var(--line);color:var(--mut);font-size:12px;text-align:center}
 @media(max-width:860px){.fg{grid-template-columns:1fr 1fr;gap:34px 24px}.fg>div:first-child{grid-column:1/-1}}
 .sv{grid-template-columns:repeat(3,1fr)}@media(max-width:900px){.sv{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.sv{grid-template-columns:1fr}}
+.sv{width:100%;max-width:none}@media(min-width:1100px){.sv{grid-template-columns:repeat(4,1fr)}}
 
 .pg{padding:15vh 5vw 4vh}.pg h1{font-size:clamp(34px,6.2vw,84px);line-height:1.03;max-width:16ch}
 .crumb{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--mut);margin-bottom:3vh}.crumb a{color:var(--mut);text-decoration:none}.crumb a:hover{color:var(--acc)}
@@ -281,7 +282,7 @@ footer.ft{text-align:left;text-transform:none;letter-spacing:0;font-size:14px;pa
 </main>
 <footer class="ft"><div class="fg"><div><span class="fb"><i>PixelCraft</i>Space</span><p>Professional photo editing and retouching by Rameez Raja. Clients worldwide.</p></div><div><h3>Services</h3><ul><li><a href="/fashion-photo-retouching/">Fashion Photo Retouching</a></li><li><a href="/beauty-skin-retouching/">Beauty &amp; Skin Retouching</a></li><li><a href="/portrait-photo-editing/">Portrait Photo Editing</a></li><li><a href="/wedding-photo-editing/">Wedding Photo Editing</a></li><li><a href="/ecommerce-product-photo-editing/">E-commerce Product Photo Editing</a></li><li><a href="/old-photo-restoration/">Old Photo Restoration</a></li></ul></div><div><h3>Explore</h3><ul><li><a href="/#work">Work</a></li><li><a href="/#process">Process</a></li><li><a href="/#about">About</a></li><li><a href="/#faq">FAQ</a></li><li><a href="/#contact">Contact</a></li></ul></div><div><h3>Connect</h3><ul><li><a href="https://wa.me/923230441056" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://instagram.com/rameezraja_official" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.behance.net/rameezsiddique" target="_blank" rel="noopener">Behance</a></li><li><a href="https://www.etsy.com/shop/PixelCraftSpace" target="_blank" rel="noopener">Etsy shop</a></li></ul></div></div><div class="fc">© <span id="yr">2026</span> PixelCraftSpace · Rameez Raja · Photo Editing &amp; Retouching</div></footer>
 <script>
-const PAIRS=[{"b": "/images/fashion-2-before.jpg", "a": "/images/fashion-2-after.jpg", "t": "/images/t/fashion-2-after.jpg", "r": 0.711}, {"b": "/images/fashion-3-before.jpg", "a": "/images/fashion-3-after.jpg", "t": "/images/t/fashion-3-after.jpg", "r": 0.667}, {"b": "/images/fashion-4-before.jpg", "a": "/images/fashion-4-after.jpg", "t": "/images/t/fashion-4-after.jpg", "r": 0.667}];let c=0,pos=50,user=false,drag=false,t=0;
+const PAIRS=[{"b": "/images/fashion-2-before.jpg", "a": "/images/fashion-2-after.jpg", "t": "/images/t/fashion-2-after.jpg", "r": 0.711}, {"b": "/images/fashion-3-before.jpg", "a": "/images/fashion-3-after.jpg", "t": "/images/t/fashion-3-after.jpg", "r": 0.667}, {"b": "/images/fashion-4-before.jpg", "a": "/images/fashion-4-after.jpg", "t": "/images/t/fashion-4-after.jpg", "r": 0.667}, {"b": "/images/fashion-5-before.jpg", "a": "/images/fashion-5-after.jpg", "t": "/images/t/fashion-5-after.jpg", "r": 0.667}];let c=0,pos=50,user=false,drag=false,t=0;
 const $=id=>document.getElementById(id),ba=$('ba');
 function set(p){pos=Math.max(0,Math.min(100,p));$('aa').style.clipPath='inset(0 0 0 '+pos+'%)';$('bar').style.left=pos+'%';ba.setAttribute('aria-valuenow',Math.round(pos))}
 function img(s,a){const i=new Image();i.src=s;i.alt=a;i.decoding='async';return i}
