@@ -171,7 +171,7 @@ footer{padding:30px 5vw;color:var(--mut);font-size:11px;letter-spacing:.18em;tex
 .sv{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:7vh}
 .sv article{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#0a0f0d;transition:.3s}
 .sv article:hover{border-color:#2f5444;transform:translateY(-4px)}
-.sv img{width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;object-position:center;background:#0a0f0d;display:block}
+.sv img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center 15%;background:#0a0f0d;display:block}
 .sv div{padding:22px 22px 26px}
 .sv h3{font-weight:400;font-size:20px;margin-bottom:10px}
 .sv p{color:var(--mut);line-height:1.7;font-size:14.5px}
@@ -407,6 +407,7 @@ function close(){lb.classList.remove('open');on=false;document.body.style.overfl
 const sv=document.querySelector('.sv');
 CN.forEach(c=>{let a=sv.querySelector('.svl[data-c="'+c+'"]');const n=ITEMS.filter(x=>x.c==c).length;
  if(!a){const it=ITEMS.find(x=>x.c==c),ar=document.createElement('article');ar.className='rv in';ar.innerHTML='<a class="svl" href="#work" data-c="'+c+'"><img src="'+th(it.a)+'" alt="'+tell(it,'a')+'" width="640" height="853" loading="lazy"><div><h3>'+c+' Photo Editing</h3><p>Professional '+c.toLowerCase()+' photo editing and retouching by PixelCraftSpace.</p><span class="vb"></span></div></a>';sv.append(ar);a=ar.firstChild}
+ {const f0=ITEMS.find(x=>x.c==c),im=a.querySelector('img');if(f0&&f0.r&&(f0.r<.6||f0.r>.9)&&im)im.style.cssText='object-fit:contain;object-position:center'}
  a.querySelector('.vb').textContent='View '+(n>1?'all '+n+' before / after':'before / after')+' →'});
 document.querySelectorAll('.svl').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openLB(a.dataset.c)}));
 $('lbx').onclick=close;lb.addEventListener('click',e=>{if(e.target==lb)close()});
