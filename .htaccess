@@ -21,3 +21,6 @@ Header set X-Content-Type-Options "nosniff"
 Header set Referrer-Policy "strict-origin-when-cross-origin"
 Header set X-Frame-Options "SAMEORIGIN"
 </IfModule>
+
+# hide git metadata
+RedirectMatch 404 /\.git
