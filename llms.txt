@@ -32,3 +32,10 @@
 ## Optional
 - [Portfolio with before and after examples](https://pixelcraftspace.com/#work)
 - [FAQ](https://pixelcraftspace.com/#faq)
+
+## More services
+- [Clipping Path & Background Removal](https://pixelcraftspace.com/clipping-path-service/): hand-drawn clipping paths, white or transparent backgrounds, shadows, batch product cut-outs.
+
+## Blog
+- [Clipping Path vs Background Removal: Which Do You Need?](https://pixelcraftspace.com/blog/clipping-path-vs-background-removal/)
+- [How to Restore Old Photos: What Can Be Fixed and What Can't](https://pixelcraftspace.com/blog/how-to-restore-old-photos/)
