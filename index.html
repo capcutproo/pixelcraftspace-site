@@ -361,7 +361,7 @@ function init(){
 const CN=[...new Set(ITEMS.map(x=>x.c))];
 let cur=0,pos=50,user=false;
 const th=s=>s.replace('images/','images/t/');
-const mk=(src,alt,t)=>{const i=new Image();i.src=t?th(src):src;i.alt=alt||'';i.decoding='async';if(t)i.loading='lazy';return i};
+const mk=(src,alt,t)=>{const i=new Image();if(!t){i.sizes='(max-width:860px) 92vw, 46vw';i.srcset=th(src)+' 640w, '+src+' 1100w'}i.src=t?th(src):src;i.alt=alt||'';i.decoding='async';if(t)i.loading='lazy';return i};
 const AL={Fashion:'Fashion photo retouching',Beauty:'Beauty skin retouching',Portrait:'Portrait photo editing',Wedding:'Wedding photo editing','E-commerce':'E-commerce product photo editing',Restoration:'Old photo restoration'};
 const tell=(it,k)=>(k=='b'?'Original photo before ':'Result after ')+(AL[it.c]||it.c+' photo editing').toLowerCase()+' by PixelCraftSpace';
 $('mq').innerHTML=(CN.map(n=>n+'<b>✦</b>').join('')).repeat(4);
