@@ -259,7 +259,7 @@ footer.ft{text-align:left;text-transform:none;letter-spacing:0;font-size:14px;pa
 @media(max-width:860px){.fg{grid-template-columns:1fr 1fr;gap:34px 24px}.fg>div:first-child{grid-column:1/-1}}
 .sv{grid-template-columns:repeat(3,1fr)}@media(max-width:900px){.sv{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.sv{grid-template-columns:1fr}}
 .sv{width:100%;max-width:none}@media(min-width:1100px){.sv{grid-template-columns:repeat(4,1fr)}}
-</style></head><body>
+.ba .tag{transition:opacity .15s}.c1 .tg.ta{left:auto;right:8px}.c1 .tg{transition:opacity .15s}</style></head><body>
 <nav aria-label="Main"><a class="lg" href="#top"><b>PixelCraft</b>Space</a><div class="nl"><a href="#work">Work</a><div class="dd"><a href="#services">Services</a><div class="dm"><div><a href="/fashion-photo-retouching/">Fashion Photo Retouching</a><a href="/beauty-skin-retouching/">Beauty &amp; Skin Retouching</a><a href="/portrait-photo-editing/">Portrait Photo Editing</a><a href="/wedding-photo-editing/">Wedding Photo Editing</a><a href="/ecommerce-product-photo-editing/">E-commerce Product Photo Editing</a><a href="/old-photo-restoration/">Old Photo Restoration</a><a href="/clipping-path-service/">Clipping Path &amp; Background Removal</a></div></div></div><a href="/blog/">Blog</a><a href="#faq">FAQ</a><a class="f" href="#contact">Contact</a></div></nav>
 <main id="top">
 <section class="hero"><div class="glow"></div>
@@ -372,7 +372,8 @@ function show(i){cur=i;const it=ITEMS[i],bx=$('ba');layer($('bb'),it,'b');layer(
  document.querySelectorAll('#tabs button').forEach((b,j)=>b.classList.toggle('on',j==CN.indexOf(it.c)));user=false;pos=0;
  const tb=$('thumbs');tb.innerHTML='';if(same.length>1)same.forEach((x,n)=>{const b=document.createElement('button');b.type='button';b.className=x===it?'on':'';b.setAttribute('aria-label',it.c+' photo '+(n+1));b.append(mk(x.a,'',1));b.onclick=()=>show(ITEMS.indexOf(x));tb.append(b)})}
 CN.forEach(n=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>show(ITEMS.findIndex(x=>x.c==n));$('tabs').append(b)});
-function set(p){pos=Math.max(0,Math.min(100,p));$('aa').style.clipPath='inset(0 0 0 '+pos+'%)';$('bar').style.left=pos+'%';$('ba').setAttribute('aria-valuenow',Math.round(pos))}
+function tagv(){const B=$('ba'),W=B.clientWidth,x=W*pos/100,tb=$('bb').querySelector('.tag'),ta=$('aa').querySelector('.tag');if(tb)tb.style.opacity=x>=tb.offsetLeft+tb.offsetWidth+6?1:0;if(ta)ta.style.opacity=x<=ta.offsetLeft-6?1:0}
+function set(p){pos=Math.max(0,Math.min(100,p));$('aa').style.clipPath='inset(0 0 0 '+pos+'%)';$('bar').style.left=pos+'%';$('ba').setAttribute('aria-valuenow',Math.round(pos));tagv();}
 const ba=$('ba');let drag=false;
 const mv=e=>{const r=ba.getBoundingClientRect();set((((e.touches?e.touches[0]:e).clientX-r.left)/r.width)*100)};
 ba.addEventListener('pointerdown',e=>{drag=user=true;mv(e)});
@@ -387,10 +388,10 @@ setInterval(()=>{if(!user&&vis)show((cur+1)%ITEMS.length)},6500);
 (function(){const hr=$('hr'),P=ITEMS.filter(x=>x.r<1),pick=c=>ITEMS.find(x=>x.c==c&&x.r<1)||P[0];
 function card(cls,it,chip){const d=document.createElement('div');d.className='pc '+cls;d.style.aspectRatio=it.r;const s=document.createElement('span');s.textContent=chip;const hi=mk(it.a,tell(it,'a'),1);hi.loading='eager';d.append(hi,s);hr.append(d)}
 const c2=pick('Portrait'),c3=pick('E-commerce');card('c2',c2,c2.c);card('c3',c3,c3.c);
-const m=document.createElement('div');m.className='pc c1';m.innerHTML='<img class="mb" alt=""><img class="ma" alt=""><i class="mbar"></i><span class="tg">Before</span>';hr.append(m);
-const mb=m.querySelector('.mb'),ma=m.querySelector('.ma'),bar=m.querySelector('.mbar'),tg=m.querySelector('.tg');let ci=-1;
+const m=document.createElement('div');m.className='pc c1';m.innerHTML='<img class="mb" alt=""><img class="ma" alt=""><i class="mbar"></i><span class="tg">Before</span><span class="tg ta">After</span>';hr.append(m);
+const mb=m.querySelector('.mb'),ma=m.querySelector('.ma'),bar=m.querySelector('.mbar'),tg=m.querySelector('.tg'),ta=m.querySelector('.ta');let ci=-1;
 (function f(n){const c=Math.floor(n/5200);if(c!=ci){ci=c;const it=P[c%P.length];mb.src=th(it.b);ma.src=th(it.a);m.style.aspectRatio=it.r}
-const p=(n%5200)/5200,q=50+50*Math.cos(p*Math.PI*2);ma.style.clipPath='inset(0 0 0 '+q+'%)';bar.style.left=q+'%';tg.textContent=q>50?'Before':'After';requestAnimationFrame(f)})(0)})();
+const p=(n%5200)/5200,q=50+50*Math.cos(p*Math.PI*2);ma.style.clipPath='inset(0 0 0 '+q+'%)';bar.style.left=q+'%';const mw=m.clientWidth*q/100;tg.style.opacity=mw>=tg.offsetLeft+tg.offsetWidth+6?1:0;ta.style.opacity=mw<=ta.offsetLeft-6?1:0;requestAnimationFrame(f)})(0)})();
 
 /* side strips, heading fan, process cards, contact side cards */
 (function(){const P=ITEMS.filter(x=>x.r<1),pick=c=>ITEMS.find(x=>x.c==c&&x.r<1)||P[0];

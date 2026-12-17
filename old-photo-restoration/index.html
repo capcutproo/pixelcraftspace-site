@@ -264,7 +264,7 @@ footer.ft{text-align:left;text-transform:none;letter-spacing:0;font-size:14px;pa
 .rel{display:flex;flex-wrap:wrap;gap:10px;margin-top:3vh}.rel a{border:1px solid var(--line);color:var(--fg);padding:11px 20px;border-radius:30px;text-decoration:none;font-size:13px;letter-spacing:.08em;transition:.3s}.rel a:hover{border-color:var(--acc);color:var(--acc)}
 .demo{padding:2vh 5vw 4vh;display:flex;flex-direction:column;align-items:center}
 @media(max-width:860px){.two{grid-template-columns:1fr}.pg h1{max-width:none}}
-</style></head><body>
+.ba .tag{transition:opacity .15s}</style></head><body>
 <nav aria-label="Main"><a class="lg" href="/"><b>PixelCraft</b>Space</a><div class="nl"><a href="/#work">Work</a><div class="dd"><a href="/#services">Services</a><div class="dm"><div><a href="/fashion-photo-retouching/">Fashion Photo Retouching</a><a href="/beauty-skin-retouching/">Beauty &amp; Skin Retouching</a><a href="/portrait-photo-editing/">Portrait Photo Editing</a><a href="/wedding-photo-editing/">Wedding Photo Editing</a><a href="/ecommerce-product-photo-editing/">E-commerce Product Photo Editing</a><a href="/old-photo-restoration/">Old Photo Restoration</a><a href="/clipping-path-service/">Clipping Path &amp; Background Removal</a></div></div></div><a href="/blog/">Blog</a><a href="/#faq">FAQ</a><a class="f" href="#contact">Contact</a></div></nav>
 <main>
 <header class="pg"><div class="crumb"><a href="/">Home</a> / <a href="/#services">Services</a> / Old Photo Restoration</div>
@@ -284,7 +284,8 @@ footer.ft{text-align:left;text-transform:none;letter-spacing:0;font-size:14px;pa
 <script>
 const PAIRS=[{"b": "/images/restoration-1-before.webp", "a": "/images/restoration-1-after.webp", "t": "/images/t/restoration-1-after.webp", "r": 0.725}];let c=0,pos=50,user=false,drag=false,t=0;
 const $=id=>document.getElementById(id),ba=$('ba');
-function set(p){pos=Math.max(0,Math.min(100,p));$('aa').style.clipPath='inset(0 0 0 '+pos+'%)';$('bar').style.left=pos+'%';ba.setAttribute('aria-valuenow',Math.round(pos))}
+function tagv(){const B=$('ba'),W=B.clientWidth,x=W*pos/100,tb=$('bb').querySelector('.tag'),ta=$('aa').querySelector('.tag');if(tb)tb.style.opacity=x>=tb.offsetLeft+tb.offsetWidth+6?1:0;if(ta)ta.style.opacity=x<=ta.offsetLeft-6?1:0}
+function set(p){pos=Math.max(0,Math.min(100,p));$('aa').style.clipPath='inset(0 0 0 '+pos+'%)';$('bar').style.left=pos+'%';ba.setAttribute('aria-valuenow',Math.round(pos));tagv();}
 function img(s,a){const i=new Image();i.src=s;i.alt=a;i.decoding='async';return i}
 function show(i){c=i;const p=PAIRS[i];[['bb',p.b,'before'],['aa',p.a,'after']].forEach(([id,s,k])=>{const el=$(id);el.querySelectorAll('img').forEach(x=>x.remove());el.prepend(img(s,"Old Photo Restoration by PixelCraftSpace"+', '+k))});ba.style.aspectRatio=p.r;ba.style.width='min(100%,'+(72*p.r)+'vh)';user=false;t=0;set(50);
  document.querySelectorAll('.thumbs button').forEach((b,j)=>b.classList.toggle('on',j==i))}
