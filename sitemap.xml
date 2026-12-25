@@ -62,7 +62,7 @@
 <image:image><image:loc>https://pixelcraftspace.com/images/portrait-photo-editing-6-before.webp</image:loc><image:caption>Original photo before portrait photo editing by PixelCraftSpace</image:caption></image:image>
 <image:image><image:loc>https://pixelcraftspace.com/images/portrait-photo-editing-6-after.webp</image:loc><image:caption>Result after portrait photo editing by PixelCraftSpace</image:caption></image:image>
 </url>
-<url><loc>https://pixelcraftspace.com/wedding-photo-editing/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+<url><loc>https://pixelcraftspace.com/wedding-photo-editing/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
 <image:image><image:loc>https://pixelcraftspace.com/images/wedding-photo-editing-1-before.webp</image:loc><image:caption>Original photo before wedding photo editing by PixelCraftSpace</image:caption></image:image>
 <image:image><image:loc>https://pixelcraftspace.com/images/wedding-photo-editing-1-after.webp</image:loc><image:caption>Result after wedding photo editing by PixelCraftSpace</image:caption></image:image>
 </url>
@@ -77,9 +77,10 @@
 <url><loc>https://pixelcraftspace.com/about/</loc><lastmod>2026-12-18</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
 <url><loc>https://pixelcraftspace.com/contact/</loc><lastmod>2026-12-18</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
 <url><loc>https://pixelcraftspace.com/privacy-policy/</loc><lastmod>2026-12-18</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://pixelcraftspace.com/jewelry-photo-retouching/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://pixelcraftspace.com/ghost-mannequin-photo-editing/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://pixelcraftspace.com/real-estate-photo-editing/</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
-  <url><loc>https://pixelcraftspace.com/clipping-path-service/</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority>
+  <url><loc>https://pixelcraftspace.com/clipping-path-service/</loc><lastmod>2026-12-25</lastmod><priority>0.9</priority>
 <image:image><image:loc>https://pixelcraftspace.com/images/ecommerce-product-photo-editing-2-before.webp</image:loc><image:caption>Original photo before clipping path and background removal by PixelCraftSpace</image:caption></image:image>
 <image:image><image:loc>https://pixelcraftspace.com/images/ecommerce-product-photo-editing-2-after.webp</image:loc><image:caption>Result after clipping path and background removal by PixelCraftSpace</image:caption></image:image>
 <image:image><image:loc>https://pixelcraftspace.com/images/ecommerce-product-photo-editing-1-before.webp</image:loc><image:caption>Original photo before clipping path and background removal by PixelCraftSpace</image:caption></image:image>
