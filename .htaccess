@@ -4,6 +4,9 @@ RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^ https://pixelcraftspace.com%{REQUEST_URI} [L,R=301]
 
+# bare image folders are not pages: send them to the home page instead of 403
+RewriteRule ^images/(t/)?$ / [R=301,L]
+
 # old image names -> descriptive names (fix pack 4)
 RewriteRule ^images/(t/)?beauty-([0-9]+)-(before|after)\.(webp|jpg)$ /images/$1beauty-skin-retouching-$2-$3.$4 [R=301,L]
 RewriteRule ^images/(t/)?fashion-([0-9]+)-(before|after)\.(webp|jpg)$ /images/$1fashion-photo-retouching-$2-$3.$4 [R=301,L]
